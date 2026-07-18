@@ -1,1 +1,2 @@
-require("giorno")
+require("config.lazy")
+require("config.config")
